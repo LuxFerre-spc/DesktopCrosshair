@@ -2,9 +2,9 @@
 
 # 桌面准星 / DesktopCrosshair
 
-轻量 Windows 黑白准星。可以使用固定黑、固定白，或让准星随交点附近背景自动选择黑白。光学设置面板显示准星的实际像素预览，切换到其他窗口时会暂停装饰动画。
+轻量 Windows 黑白准星。可以使用固定黑、固定白，或让准星随交点附近背景自动选择黑白。星云背景的半透明设置面板显示准星的实际像素预览，切换到其他窗口时会暂停装饰动画。
 
-[下载 1.2.0 安装版](https://github.com/LuxFerre-spc/DesktopCrosshair/releases/download/v1.2.0/DesktopCrosshair-1.2.0-Setup.exe) · [下载便携 ZIP](https://github.com/LuxFerre-spc/DesktopCrosshair/releases/download/v1.2.0/DesktopCrosshair-1.2.0-Portable.zip) · [SHA256 校验](https://github.com/LuxFerre-spc/DesktopCrosshair/releases/download/v1.2.0/SHA256SUMS.txt)
+[下载 1.3.0 安装版](https://github.com/LuxFerre-spc/DesktopCrosshair/releases/download/v1.3.0/DesktopCrosshair-1.3.0-Setup.exe) · [下载便携 ZIP](https://github.com/LuxFerre-spc/DesktopCrosshair/releases/download/v1.3.0/DesktopCrosshair-1.3.0-Portable.zip) · [SHA256 校验](https://github.com/LuxFerre-spc/DesktopCrosshair/releases/download/v1.3.0/SHA256SUMS.txt)
 
 ![桌面准星设置预览](assets/settings.png)
 
